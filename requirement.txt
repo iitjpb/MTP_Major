@@ -1,0 +1,5 @@
+crewai>=0.20.6
+langchain>=0.1.16
+langchain-community>=0.0.32
+ollama>=0.1.6
+langgraph>=0.0.40
